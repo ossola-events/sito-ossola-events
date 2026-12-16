@@ -1,51 +1,188 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ossola Events APS — Le notti migliori della valle</title>
-<meta name="description" content="OSSOLA EVENTS APS organizza feste ed eventi culturali, sociali e ricreativi in Ossola.">
+<meta name="description" content="OSSOLA EVENTS APS organizza feste ed eventi culturali, sociali e ricreativi in Ossola. Carnevale, Summer Vibes e Festival 2027.">
+<meta property="og:title" content="Ossola Events">
+<meta property="og:description" content="Le notti migliori della valle.">
+<meta property="og:image" content="img/foto2.jpg">
+<link rel="icon" href="img/logo.jpg">
+<style>@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff2;base64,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) format('woff2')}</style>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#07040f;color:#fff}
-a{color:inherit}.hero{min-height:92svh;position:relative;display:flex;align-items:flex-end;overflow:hidden}
-.hero>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.08)}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,4,15,.25),rgba(7,4,15,.08) 38%,rgba(7,4,15,.92) 88%)}
-.hero-in{position:relative;z-index:1;width:min(1100px,100%);margin:auto;padding:28px 22px 54px;text-align:center}
-.logo{width:118px;height:118px;object-fit:cover;border-radius:50%;border:2px solid rgba(255,255,255,.75);box-shadow:0 18px 50px rgba(0,0,0,.45)}
-h1{font-size:clamp(44px,9vw,92px);letter-spacing:.02em;line-height:.95;margin:20px 0 14px;text-shadow:0 4px 30px rgba(0,0,0,.55)}
-.tag{font-size:clamp(18px,3.4vw,27px);font-weight:650;margin:0 auto;max-width:720px;text-shadow:0 2px 18px rgba(0,0,0,.7)}
-.cta{display:inline-block;margin-top:28px;background:#fff;color:#120826;text-decoration:none;font-weight:800;padding:15px 26px;border-radius:999px}
-main{width:min(1100px,100%);margin:auto;padding:58px 22px 30px}
-h2{font-size:clamp(30px,5vw,48px);margin:0 0 24px;text-align:center}
-.dates{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:64px}
-.card{background:linear-gradient(160deg,#1d1238,#100a24);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px 22px;text-align:center}
-.card b{display:block;font-size:25px;margin-bottom:8px}.card span{color:#d9d2ee;font-size:17px}
-.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:18px}
-.photos img{width:100%;height:100%;min-height:260px;object-fit:cover;border-radius:22px;display:block}
-.linkrow{text-align:center;margin:26px 0 64px}.linkrow a{display:inline-block;margin:6px;padding:13px 22px;border:1px solid rgba(255,255,255,.35);border-radius:999px;text-decoration:none;font-weight:750}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:58px}
-.two .card p{color:#d9d2ee}.two a{color:#ffcf5c;font-weight:750;word-break:break-word}
-footer{border-top:1px solid rgba(255,255,255,.14);padding:30px 10px 18px;text-align:center;color:#ddd;line-height:1.65}
-footer a{color:#ffcf5c}
-@media(max-width:720px){.dates,.two{grid-template-columns:1fr}.photos{grid-template-columns:1fr 1fr;gap:10px}.photos img{min-height:180px}.hero{min-height:88svh}}
-</style></head><body>
-<header class="hero"><img class="bg" src="img/hero.jpg" alt="Folla a una festa Ossola Events">
-<div class="hero-in"><img class="logo" src="img/logo.jpg" alt="Logo Ossola Events">
-<h1>OSSOLA EVENTS</h1><p class="tag">Organizziamo feste in Ossola così non dovete andare a Milano.</p>
-<a class="cta" href="#date">Le date 2027</a></div></header>
+  :root{
+    --bg:#08060e; --panel:#120e1f; --line:rgba(255,255,255,.14);
+    --text:#fff; --muted:#cfc9dd; --accent:#ff2e88; --accent2:#ff8a00;
+    --pad:clamp(20px,5vw,64px); --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  ::selection{background:var(--accent);color:#fff}
+
+  /* ---------- HERO ---------- */
+  .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+  .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 32%;z-index:-2}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;
+    background:linear-gradient(180deg,rgba(8,6,14,.55) 0%,rgba(8,6,14,0) 30%,rgba(8,6,14,.25) 58%,rgba(8,6,14,.96) 100%)}
+  .topbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:18px var(--pad)}
+  .topbar img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.5)}
+  .ig{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;
+      border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:11px 18px;backdrop-filter:blur(6px);background:rgba(8,6,14,.35)}
+  .ig:active,.ig:hover{background:#fff;color:#08060e}
+  .hero-in{width:min(var(--max),100%);margin:0 auto;padding:0 var(--pad) clamp(36px,7vh,72px)}
+  .eyebrow{font-size:12px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:#ffd7e8;margin-bottom:14px}
+  h1{font-family:Anton,Impact,"Arial Black",sans-serif;font-weight:400;text-transform:uppercase;
+     font-size:clamp(52px,13.5vw,128px);line-height:.94;letter-spacing:.005em}
+  h1 .grad{background:linear-gradient(92deg,var(--accent2),var(--accent) 55%,#8b3dff);
+           -webkit-background-clip:text;background-clip:text;color:transparent}
+  .tag{margin-top:18px;font-size:clamp(17px,2.6vw,22px);line-height:1.45;color:#f2eef9;max-width:34ch}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 26px;border-radius:999px;
+       font-weight:800;font-size:15px;text-decoration:none;letter-spacing:.02em}
+  .btn-solid{background:#fff;color:#08060e}
+  .btn-ghost{border:1px solid rgba(255,255,255,.6);color:#fff;background:rgba(8,6,14,.3);backdrop-filter:blur(6px)}
+
+  /* ---------- SECTIONS ---------- */
+  main{width:min(var(--max),100%);margin:0 auto;padding:0 var(--pad)}
+  section{padding:clamp(56px,10vh,104px) 0 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:8px}
+  h2{font-family:Anton,Impact,"Arial Black",sans-serif;font-weight:400;text-transform:uppercase;
+     font-size:clamp(34px,7vw,58px);line-height:1}
+  .sec-head span{font-size:12px;font-weight:800;letter-spacing:.28em;color:var(--muted)}
+
+  /* dates: editorial rows, no cards */
+  .date{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 20px;
+        padding:26px 2px;border-top:1px solid var(--line)}
+  .date:last-child{border-bottom:1px solid var(--line)}
+  .date h3{font-family:Anton,Impact,"Arial Black",sans-serif;font-weight:400;text-transform:uppercase;
+           font-size:clamp(28px,6vw,46px);line-height:1.02}
+  .date p{color:var(--muted);font-size:15px;margin-top:6px}
+  .date .when{text-align:right;font-weight:800;font-size:clamp(15px,2.4vw,19px);white-space:nowrap}
+  .date .when small{display:block;color:var(--muted);font-weight:600;font-size:13px;margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .gallery figure{position:relative;overflow:hidden;border-radius:18px;aspect-ratio:4/5;background:var(--panel)}
+  .gallery figure.wide{grid-column:1/-1;aspect-ratio:16/10}
+  .gallery img{width:100%;height:100%;object-fit:cover}
+  /* foto1/3/4 sono locandine vecchie: inquadratura stretta sulla sola parte
+     fotografica, scritte e date fuori campo */
+  .crop-masks img,.crop-sunset img,.crop-stadium img{position:absolute;max-width:none;height:auto}
+  .crop-masks img{width:360%;left:-15%;top:-8%}
+  .crop-sunset img{width:400%;left:0;top:-175%}
+  .crop-stadium img{width:340%;left:-220%;top:-532%}
+  .crop-party img{object-position:center 38%}
+  .gallery-link{display:flex;justify-content:center;margin-top:26px}
+
+  /* join */
+  .join{display:grid;grid-template-columns:1fr;gap:12px;padding-bottom:clamp(56px,10vh,104px)}
+  .join a{display:block;text-decoration:none;border:1px solid var(--line);border-radius:22px;padding:30px 26px;background:var(--panel)}
+  .join a strong{display:block;font-family:Anton,Impact,"Arial Black",sans-serif;font-weight:400;text-transform:uppercase;
+                 font-size:clamp(26px,5.4vw,38px);line-height:1.05}
+  .join a span{display:block;color:var(--muted);margin-top:10px;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+  .join a.hot{background:linear-gradient(120deg,#ff8a00,#ff2e88 60%,#8b3dff);border:none}
+  .join a.hot span{color:rgba(255,255,255,.92)}
+
+  footer{border-top:1px solid var(--line)}
+  .foot{width:min(var(--max),100%);margin:0 auto;padding:40px var(--pad) 48px;color:var(--muted);font-size:14px;line-height:1.75}
+  .foot .brand{font-family:Anton,Impact,"Arial Black",sans-serif;color:#fff;font-size:22px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
+  .foot a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);overflow-wrap:anywhere}
+  .foot address{font-style:normal}
+
+  @media (min-width:760px){
+    .gallery{grid-template-columns:repeat(3,1fr);gap:14px}
+    .gallery figure.wide{grid-column:span 2;aspect-ratio:16/9}
+    .gallery figure{aspect-ratio:3/4}
+    .join{grid-template-columns:1fr 1fr}
+    .crop-stadium img{top:-600%}
+    .date{padding:32px 2px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-bg" src="img/foto2.jpg" alt="Folla a una festa Ossola Events" fetchpriority="high">
+  <div class="topbar">
+    <img src="img/logo.jpg" alt="Logo Ossola Events">
+    <a class="ig" href="https://www.instagram.com/ossola_events/">Instagram</a>
+  </div>
+  <div class="hero-in">
+    <p class="eyebrow">Ossola Events</p>
+    <h1>La festa<br>è qui.<br><span class="grad">Non a Milano.</span></h1>
+    <p class="tag">Le notti migliori della valle, zero scuse.</p>
+    <div class="hero-cta">
+      <a class="btn btn-solid" href="#date">Date 2027</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/ossola_events/">@ossola_events</a>
+    </div>
+  </div>
+</header>
+
 <main>
-<section id="date"><h2>2027</h2><div class="dates">
-<div class="card"><b>Carnevale</b><span>2027</span></div>
-<div class="card"><b>Summer Vibes</b><span>Giugno 2027 · Vogogna</span></div>
-<div class="card"><b>Festival</b><span>Luglio 2027 · Stadio Villadossola</span></div>
-</div></section>
-<section><h2>Le nostre notti</h2><div class="photos">
-<img src="img/foto1.jpg" alt="Festa Ossola Events"><img src="img/foto2.jpg" alt="Festa Ossola Events">
-<img src="img/foto3.jpg" alt="Festa Ossola Events"><img src="img/foto4.jpg" alt="Festa Ossola Events">
-</div><div class="linkrow"><a href="https://drive.google.com/drive/folders/1Q_BbnSUDDEmOFKhj1YBPUKgNwSV7b8IO">Foto Festival</a>
-<a href="https://www.instagram.com/ossola_events/">Seguici su Instagram</a></div></section>
-<section class="two">
-<div class="card"><b>Diventa volontario</b><p>Scrivici e sali in squadra.</p><a href="mailto:ossolaevents@gmail.com">ossolaevents@gmail.com</a></div>
-<div class="card"><b>Diventa sponsor</b><p>Il tuo marchio alle notti migliori della valle.</p><a href="mailto:ossolaevents@gmail.com">ossolaevents@gmail.com</a></div>
-</section>
-<footer><strong>OSSOLA EVENTS APS</strong><br>Via Gaggio 11b, 28844 Villadossola (VB), Italia<br>
-Codice fiscale 93044170038<br><a href="mailto:ossolaevents@gmail.com">ossolaevents@gmail.com</a><br>
-Attività culturali, sociali e ricreative ed eventi in Ossola.</footer>
-</main></body></html>
+  <section id="date" aria-label="Date 2027">
+    <div class="sec-head"><h2>2027</h2><span>Tre notti</span></div>
+
+    <article class="date">
+      <div><h3>Carnevale</h3></div>
+      <p class="when">2027</p>
+    </article>
+
+    <article class="date">
+      <div><h3>Summer Vibes</h3><p>Vogogna</p></div>
+      <p class="when">Giugno<small>2027</small></p>
+    </article>
+
+    <article class="date">
+      <div><h3>Festival</h3><p>Stadio Villadossola</p></div>
+      <p class="when">Luglio<small>2027</small></p>
+    </article>
+  </section>
+
+  <section aria-label="Foto">
+    <div class="sec-head"><h2>Le nostre notti</h2><span>Foto vere</span></div>
+    <div class="gallery">
+      <figure class="wide crop-stadium"><img src="img/foto4.jpg" alt="Folla al Festival Ossola Events" loading="lazy"></figure>
+      <figure class="crop-masks"><img src="img/foto1.jpg" alt="Maschere di Carnevale" loading="lazy"></figure>
+      <figure class="crop-party"><img src="img/hero.jpg" alt="Festa in maschera Ossola Events" loading="lazy"></figure>
+      <figure class="crop-sunset"><img src="img/foto3.jpg" alt="Tramonto a Summer Vibes" loading="lazy"></figure>
+      <figure class="crop-party"><img src="img/foto2.jpg" alt="Ragazzi a una festa Ossola Events" loading="lazy"></figure>
+    </div>
+    <div class="gallery-link">
+      <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/1Q_BbnSUDDEmOFKhj1YBPUKgNwSV7b8IO">Foto Festival</a>
+    </div>
+  </section>
+
+  <section aria-label="Partecipa">
+    <div class="sec-head"><h2>Ci vediamo lì</h2></div>
+    <div class="join">
+      <a class="hot" href="mailto:ossolaevents@gmail.com?subject=Voglio%20diventare%20volontario">
+        <strong>Diventa volontario</strong>
+        <span>Scrivici: ossolaevents@gmail.com</span>
+      </a>
+      <a href="mailto:ossolaevents@gmail.com?subject=Voglio%20diventare%20sponsor">
+        <strong>Diventa sponsor</strong>
+        <span>Il tuo marchio alle notti migliori della valle: ossolaevents@gmail.com</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <p class="brand">Ossola Events APS</p>
+    <address>
+      Via Gaggio 11b, 28844 Villadossola (VB), Italia<br>
+      Codice fiscale 93044170038<br>
+      <a href="mailto:ossolaevents@gmail.com">ossolaevents@gmail.com</a>
+    </address>
+    <p>Attività culturali, sociali e ricreative ed eventi in Ossola.</p>
+  </div>
+</footer>
+
+</body>
+</html>
