@@ -27,16 +27,16 @@
   .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
   .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 32%;z-index:-2}
   .hero::after{content:"";position:absolute;inset:0;z-index:-1;
-    background:linear-gradient(180deg,rgba(8,6,14,.55) 0%,rgba(8,6,14,0) 30%,rgba(8,6,14,.25) 58%,rgba(8,6,14,.96) 100%)}
+    background:linear-gradient(180deg,rgba(8,6,14,.62) 0%,rgba(8,6,14,.05) 28%,rgba(8,6,14,.38) 55%,rgba(8,6,14,.97) 100%)}
   .topbar{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:18px var(--pad)}
-  .topbar img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.5)}
+  .topbar img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.5)}
   .ig{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;
       border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:11px 18px;backdrop-filter:blur(6px);background:rgba(8,6,14,.35)}
   .ig:active,.ig:hover{background:#fff;color:#08060e}
   .hero-in{width:min(var(--max),100%);margin:0 auto;padding:0 var(--pad) clamp(36px,7vh,72px)}
   .eyebrow{font-size:12px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:#ffd7e8;margin-bottom:14px}
   h1{font-family:Anton,Impact,"Arial Black",sans-serif;font-weight:400;text-transform:uppercase;
-     font-size:clamp(52px,13.5vw,128px);line-height:.94;letter-spacing:.005em}
+     font-size:clamp(48px,11vw,104px);line-height:.94;letter-spacing:.005em}
   h1 .grad{background:linear-gradient(92deg,var(--accent2),var(--accent) 55%,#8b3dff);
            -webkit-background-clip:text;background-clip:text;color:transparent}
   .tag{margin-top:18px;font-size:clamp(17px,2.6vw,22px);line-height:1.45;color:#f2eef9;max-width:34ch}
@@ -74,8 +74,9 @@
   .crop-masks img,.crop-sunset img,.crop-stadium img{position:absolute;max-width:none;height:auto}
   .crop-masks img{width:360%;left:-15%;top:-8%}
   .crop-sunset img{width:400%;left:0;top:-175%}
-  .crop-stadium img{width:340%;left:-220%;top:-532%}
+  .crop-stadium img{width:340%;left:-220%;top:-536%}
   .crop-party img{object-position:center 38%}
+  .gallery figure:last-child img{scale:1.18;object-position:center 30%}
   .gallery-link{display:flex;justify-content:center;margin-top:26px}
 
   /* join */
@@ -99,8 +100,22 @@
     .gallery figure{aspect-ratio:3/4}
     .join{grid-template-columns:1fr 1fr}
     .crop-stadium img{top:-600%}
+    .crop-masks img{top:4%}
     .date{padding:32px 2px}
   }
+
+  .proof{display:flex;gap:0;margin-top:34px;border-top:1px solid rgba(255,255,255,.28);padding-top:18px;max-width:640px}
+  .proof div{flex:1}.proof b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(22px,4vw,32px)}
+  .proof span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ddd6ee}
+  .date{transition:background .25s,padding-left .25s}.date:hover{background:rgba(255,255,255,.04);padding-left:14px}
+  .date .num{font-size:12px;font-weight:800;letter-spacing:.24em;color:var(--accent);margin-bottom:8px;display:block}
+  .gallery figure img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.gallery figure:hover img{transform:scale(1.05)}
+  .crop-masks:hover img,.crop-sunset:hover img,.crop-stadium:hover img{transform:scale(1.03)}
+  .join a{transition:transform .25s,border-color .25s}.join a:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.45)}
+  .join a strong::after{content:" \2192";color:var(--accent2)} .join a.hot strong::after{color:#fff}
+  .btn{transition:transform .2s,background .2s,color .2s}.btn:hover{transform:translateY(-2px)}
+  .btn-solid:hover{background:var(--accent);color:#fff}
+  @media(max-width:560px){.proof span{font-size:10px}.hero-cta .btn{flex:1}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -120,6 +135,11 @@
       <a class="btn btn-solid" href="#date">Date 2027</a>
       <a class="btn btn-ghost" href="https://www.instagram.com/ossola_events/">@ossola_events</a>
     </div>
+    <div class="proof">
+      <div><b>3.700+</b><span>Instagram</span></div>
+      <div><b>1.500+</b><span>Al Festival</span></div>
+      <div><b>2.500 €</b><span>Donati</span></div>
+    </div>
   </div>
 </header>
 
@@ -128,17 +148,17 @@
     <div class="sec-head"><h2>2027</h2><span>Tre notti</span></div>
 
     <article class="date">
-      <div><h3>Carnevale</h3></div>
+      <div><span class="num">01</span><h3>Carnevale</h3></div>
       <p class="when">2027</p>
     </article>
 
     <article class="date">
-      <div><h3>Summer Vibes</h3><p>Vogogna</p></div>
+      <div><span class="num">02</span><h3>Summer Vibes</h3><p>Vogogna</p></div>
       <p class="when">Giugno<small>2027</small></p>
     </article>
 
     <article class="date">
-      <div><h3>Festival</h3><p>Stadio Villadossola</p></div>
+      <div><span class="num">03</span><h3>Festival</h3><p>Stadio Villadossola</p></div>
       <p class="when">Luglio<small>2027</small></p>
     </article>
   </section>
